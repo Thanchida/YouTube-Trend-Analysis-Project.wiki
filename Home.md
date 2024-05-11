@@ -1,4 +1,3 @@
-> weekly plan
-* week 1
-    * Fix all comment from instructor in proposal and get proposal approved.
+## Project Documents
+[Development plan](https://github.com/Thanchida/YouTube-Trend-Analysis-Project/wiki/Development-Plan)
 
